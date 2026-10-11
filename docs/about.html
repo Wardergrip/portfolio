@@ -19,7 +19,7 @@
 	<script>loadTheme()</script>
 	<!-- if class = dark then dark mode enabled -->
 	<div class="w-full h-full min-h-screen dark:bg-neutral-800">
-		<div class="px-16">
+		<div class="px-4 md:px-16">
 			<!-- COMPONENT:nav -->
 <nav class="flex flex-col md:flex-row items-center justify-between w-full pt-8">
 	<div>
@@ -55,20 +55,23 @@
 <!-- /COMPONENT:nav -->
 			<main class="mt-20 pb-96">
 				<div class="max-w-3xl mx-auto">
-					<div class="w-full flex flex-col justify-center items-center mb-16">
-						<img src="assets/logo.webp" class="w-96" alt="Raccoon head logo" title="I use a raccoon as mascotte">
+					<div class="w-full flex flex-col justify-center items-center text-center mb-16">
+						<img src="assets/logo.webp" class="w-64 sm:w-80 md:w-96 max-w-full" alt="Raccoon head logo"
+							title="I use a raccoon as mascotte">
 						<h2 class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 text-xl mb-2">
 							Game Developer</h2>
-						<h1 class="dark:text-gray-200 text-5xl font-bold">Reï Messely</h1>
+						<h1 class="dark:text-gray-200 text-4xl sm:text-5xl font-bold">Reï Messely</h1>
 						<h2 class="dark:text-neutral-400 text-3xl font-medium">Wardergrip</h2>
 					</div>
 
 					<!-- About Section -->
 					<section>
-					<div class="flex flex-col md:flex-row items-center gap-8 mb-12 p-8 bg-neutral-700 shadow-2xl rounded-lg">
-						<img src="./assets/StareRei.webp" class="w-[200px] h-[200px] rounded-full shadow-xl flex-shrink-0"
+					<div
+							class="flex flex-col md:flex-row items-center gap-6 md:gap-8 mb-12 p-6 md:p-8 bg-neutral-700 shadow-2xl rounded-lg">
+						<img src="./assets/StareRei.webp"
+							class="w-32 h-32 md:w-[200px] md:h-[200px] rounded-full shadow-xl flex-shrink-0"
 							alt="A nice picture of me" title="This is me!">
-						<div class="flex-1">
+						<div class="flex-1 min-w-0">
 							<h2 class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 text-3xl font-bold mb-4">
 								About me
 							</h2>
@@ -115,111 +118,133 @@
 					</div>
 
 					<section class="mt-32 mb-32 max-w-6xl mx-auto px-4">
+						<h3
+							class="text-center text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 text-4xl font-bold mb-16">
+							Experience
+						</h3>
 						<div class="relative">
-							<!-- Vertical line -->
-							<div class="absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-neutral-600"></div>
+							<!-- Vertical line (desktop only) -->
+							<div
+								class="absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-neutral-600 hidden md:block">
+							</div>
 
 							<!-- 2026 -->
-							<div class="mb-24 flex items-center w-full flex-row-reverse">
-								<div class="w-1/2 pl-12 text-left">
-									<h3 class="dark:text-white text-xl font-bold">
-										Gameplay Programmer
-									</h3>
-									<p class="text-sm text-blue-400 mb-2">
-										Nov 2025 – Present · Triangle Factory
-									</p>
-									<p class="dark:text-neutral-300 text-sm leading-relaxed">
-										Working on updates for award winning Forefront
-									</p>
+							<div
+								class="mb-12 md:mb-24 flex flex-col md:flex-row md:items-center w-full md:flex-row-reverse">
+								<div
+									class="w-full md:w-1/2 md:pl-12 text-left order-2 md:order-none">
+									<div class="md:pl-6 border-l-2 border-blue-500 md:border-l-0 pl-4">
+										<h3 class="dark:text-white text-xl font-bold">
+											Gameplay Programmer
+										</h3>
+										<p class="text-sm text-blue-400 mb-2">
+											Nov 2025 – Present · Triangle Factory
+										</p>
+										<p class="dark:text-neutral-300 text-sm leading-relaxed">
+											Working on updates for award winning Forefront
+										</p>
+									</div>
 								</div>
 
-								<div class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] rounded-full bg-blue-500 text-white text-sm font-bold shadow-lg">
+								<div
+									class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] self-start md:self-auto rounded-full bg-blue-500 text-white text-sm font-bold shadow-lg order-1 md:order-none">
 									2026
 								</div>
 
 								<!-- Images -->
-								<div class="w-1/2 pr-12 flex flex-col gap-4">
+								<div class="w-full md:w-1/2 md:pr-12 flex flex-col gap-4 order-3">
 									<img src="assets/Forefront/forefront_thumb.webp"
-										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300"
+										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 w-full h-auto"
 										alt="Forefront">
 								</div>
 							</div>
 
 							<!-- 2025 -->
-							<div class="mb-24 flex items-center w-full">
-								<div class="w-1/2 pr-12 text-right">
-									<h3 class="dark:text-white text-xl font-bold">
-										Lead Game Developer
-									</h3>
-									<p class="text-sm text-blue-400 mb-2">
-										Feb 2025 – Nov 2025 · Triangle Factory
-									</p>
-									<p class="dark:text-neutral-300 text-sm leading-relaxed">
-										Responsible for delivering updates with a small team.
-									</p>
+							<div class="mb-12 md:mb-24 flex flex-col md:flex-row md:items-center w-full">
+								<div class="w-full md:w-1/2 md:pr-12 text-left md:text-right order-2 md:order-none">
+									<div class="md:pr-6 border-r-2 border-blue-500 md:border-r-0 pr-4 pl-4 md:pl-0">
+										<h3 class="dark:text-white text-xl font-bold">
+											Lead Game Developer
+										</h3>
+										<p class="text-sm text-blue-400 mb-2">
+											Feb 2025 – Nov 2025 · Triangle Factory
+										</p>
+										<p class="dark:text-neutral-300 text-sm leading-relaxed">
+											Responsible for delivering updates with a small team.
+										</p>
+									</div>
 								</div>
 
 								<!-- Dot -->
-								<div class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] rounded-full bg-blue-500 text-white text-sm font-bold shadow-lg">
+								<div
+									class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] self-start md:self-auto rounded-full bg-blue-500 text-white text-sm font-bold shadow-lg order-1 md:order-none">
 									2025
 								</div>
 
 								<!-- Images -->
-								<div class="w-1/2 pl-12 flex flex-col gap-4">
+								<div class="w-full md:w-1/2 md:pl-12 flex flex-col gap-4 order-3">
 									<img src="assets/HyperDash/hyperdash_thumb_alt.webp"
-										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300"
+										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 w-full h-auto"
 										alt="HyperDash: Sword update">
 								</div>
 							</div>
 
 							<!-- 2024 -->
-							<div class="mb-24 flex items-center w-full flex-row-reverse">
-								<div class="w-1/2 pl-12 text-left">
-									<h3 class="dark:text-white text-xl font-bold">
-										Graphics & Tools Programmer
-									</h3>
-									<p class="text-sm text-blue-400 mb-2">
-										Jun 2024 – Feb 2025 · Triangle Factory
-									</p>
-									<p class="dark:text-neutral-300 text-sm leading-relaxed">
-										Researched and implemented optimizations for Forefront.<br>
-										Set up and maintained level setup pipeline. Developed engine tools for artists. <br>
-									</p>
+							<div
+								class="mb-12 md:mb-24 flex flex-col md:flex-row md:items-center w-full md:flex-row-reverse">
+								<div class="w-full md:w-1/2 md:pl-12 text-left order-2 md:order-none">
+									<div class="md:pl-6 border-l-2 border-blue-500 md:border-l-0 pl-4">
+										<h3 class="dark:text-white text-xl font-bold">
+											Graphics & Tools Programmer
+										</h3>
+										<p class="text-sm text-blue-400 mb-2">
+											Jun 2024 – Feb 2025 · Triangle Factory
+										</p>
+										<p class="dark:text-neutral-300 text-sm leading-relaxed">
+											Researched and implemented optimizations for Forefront.<br>
+											Set up and maintained level setup pipeline. Developed engine tools for artists.
+										</p>
+									</div>
 								</div>
 
-								<div class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] rounded-full bg-blue-500 text-white text-sm font-bold shadow-lg">
+								<div
+									class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] self-start md:self-auto rounded-full bg-blue-500 text-white text-sm font-bold shadow-lg order-1 md:order-none">
 									2024
 								</div>
 
 								<!-- Images -->
-								<div class="w-1/2 pr-12 flex flex-col gap-4">
+								<div class="w-full md:w-1/2 md:pr-12 flex flex-col gap-4 order-3">
 									<img src="assets/Forefront/forefront_thumb.webp"
-										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300"
+										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 w-full h-auto"
 										alt="Forefront">
 								</div>
 							</div>
 
-							<div class="flex items-center w-full">
-								<div class="w-1/2 pr-12 text-right">
-									<h3 class="dark:text-white text-xl font-bold">
-										Intern Game Developer
-									</h3>
-									<p class="text-sm text-blue-400 mb-2">
-										Feb 2024 – Jun 2024 · Triangle Factory
-									</p>
-									<p class="dark:text-neutral-300 text-sm leading-relaxed">
-										Working on updates for Hyper dash.<br>
-										Bugfixes, QoL, gameplay features and anti-cheat measures.
-									</p>
+							<!-- 2023 -->
+							<div class="flex flex-col md:flex-row md:items-center w-full">
+								<div class="w-full md:w-1/2 md:pr-12 text-left md:text-right order-2 md:order-none">
+									<div class="md:pr-6 border-r-2 border-blue-500 md:border-r-0 pr-4 pl-4 md:pl-0">
+										<h3 class="dark:text-white text-xl font-bold">
+											Intern Game Developer
+										</h3>
+										<p class="text-sm text-blue-400 mb-2">
+											Feb 2024 – Jun 2024 · Triangle Factory
+										</p>
+										<p class="dark:text-neutral-300 text-sm leading-relaxed">
+											Working on updates for Hyper dash.<br>
+											Bugfixes, QoL, gameplay features and anti-cheat measures.
+										</p>
+									</div>
 								</div>
 
-								<div class="relative z-10 flex items-center justify-center px-3 py-1 min-w-[3rem] rounded-full text-sm font-bold shadow-lg">
+								<div
+									class="relative z-10 hidden md:flex items-center justify-center px-3 py-1 min-w-[3rem] rounded-full text-sm font-bold shadow-lg order-1 md:order-none">
 								</div>
 
 								<!-- Images -->
-								<div class="w-1/2 pl-12 flex flex-col gap-4">
+								<div class="w-full md:w-1/2 md:pl-12 flex flex-col gap-4 order-3">
 									<img src="assets/HyperDash/hyperdash_thumb.webp"
-										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300"
+										class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 w-full h-auto"
 										alt="HyperDash">
 								</div>
 							</div>
@@ -259,7 +284,7 @@
 		</div>
 		
 		<footer class="w-full dark:bg-neutral-950 py-12 border-t border-neutral-800">
-			<div class="px-16">
+			<div class="px-4 md:px-16">
 				<div class="flex flex-col items-center justify-center gap-6">
 					<div class="flex flex-wrap items-center justify-center gap-8 md:gap-12">
 						<a href="https://github.com/Wardergrip" target="_blank"

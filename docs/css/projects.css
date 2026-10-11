@@ -15,3 +15,13 @@
 .border-transparent {
   border-color: transparent;
 }
+
+/* Prevent long URLs / words from forcing horizontal scroll on small screens */
+body {
+  overflow-wrap: break-word;
+}
+
+/* Images should never force their container wider than the viewport */
+img {
+  max-width: 100%;
+}
